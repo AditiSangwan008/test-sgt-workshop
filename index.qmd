@@ -1,0 +1,55 @@
+---
+title: "College Diaries"
+author: "Aditi&Priyanka"
+format:
+  html:
+    embed-resources: true
+---
+
+## About my research
+**College** becomes more beautiful when you have that one friend who makes even the simplest moments special. *Two girls*, different personalities, endless conversations, silly laughter, shared secrets, and countless memories. From attending lectures and roaming around campus to sharing food, making fun of each other, and finding reasons to laugh at the smallest things, every day becomes a little more memorable. ***We may not know what the future holds or how often life will bring us together, but these college days will always remind us of a friendship that made ordinary moments extraordinary.*** ❤️
+
+
+![](images/friends.jpeg)
+
+![](https://i.pinimg.com/736x/d7/08/87/d708879ab163505aa669d1e1c7d9bc89.jpg)
+## Setup
+
+```{r}
+#| message: false
+library(gapminder)
+library(dplyr)
+library(ggplot2)
+```
+
+## The data
+
+<!-- HANDS-ON 3a: show the first rows of gapminder with head() -->
+
+```{r}
+
+```
+
+## India in 2007
+
+<!-- HANDS-ON 3b: keep only India in 2007 with filter() -->
+
+```{r}
+
+```
+
+## Life expectancy over time
+
+<!-- HANDS-ON 3c: draw a line chart of lifeExp against year for 3-4 countries -->
+
+```{r}
+#| echo: false
+#| fig-cap: "Life expectancy, 1952-2007"
+
+```
+
+## What I found
+
+<!-- HANDS-ON 4: write two sentences interpreting the chart.
+     Put one number from the data inside your sentence using inline code.
+     Add one citation, e.g. [@koli2021], after you create references.bib. -->
